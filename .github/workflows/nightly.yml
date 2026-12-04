@@ -1,12 +1,10 @@
 # Nightly dev builds: fresh prebuilt binaries from `main`, published to a single
 # rolling `nightly` prerelease so people can download the latest unreleased code
-# without a toolchain. UNTESTED until first run (scheduled/dispatch only).
+# without a toolchain. UNTESTED until first run (manual dispatch only).
 # Install:  curl -fsSL .../scripts/get.sh | THYMOS_VERSION=nightly sh
 name: Nightly
 
 on:
-  schedule:
-    - cron: "0 7 * * *" # daily 07:00 UTC
   workflow_dispatch:
 
 permissions:
